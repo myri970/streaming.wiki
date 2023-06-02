@@ -1,2 +1,1 @@
-![image](https://github.com/myri970/streaming/assets/90011866/cd3e6cc0-a5e8-496e-b625-6a1bca43e480)
-
+![image](https://github.com/myri970/streaming/assets/90011866/74417afa-e754-42af-8cd9-b1330e6768ff)
